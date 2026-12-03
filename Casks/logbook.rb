@@ -1,7 +1,7 @@
 cask "logbook" do
   version "0.1.0"
   # Set by the release workflow of alex0ptr/logbook for each new version.
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  sha256 "36ddabe3f0fec54fa0dd60c8f6be3dfe0a9bd417b5aca8ecf2a6388f093f8278"
 
   url "https://github.com/alex0ptr/logbook/releases/download/v#{version}/Logbook-v#{version}-macos-arm64.zip"
   name "Logbook"
